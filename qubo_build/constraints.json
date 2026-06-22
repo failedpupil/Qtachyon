@@ -1,0 +1,204 @@
+[
+    {
+        "name": "propellant_limit_0",
+        "relation": "<=",
+        "weight": 264.0,
+        "slack_variables": [
+            "propellant_limit_0_slack_0",
+            "propellant_limit_0_slack_1"
+        ],
+        "lhs": {
+            "m_0_oh_0": 0.0,
+            "m_0_oh_1": 2.0,
+            "m_0_oh_2": 2.0,
+            "m_0_oh_3": 3.0,
+            "m_0_oh_4": 4.0
+        },
+        "rhs": 3.0,
+        "lhs_bin": {
+            "m_0_oh_0": 0.0,
+            "m_0_oh_1": 2.0,
+            "m_0_oh_2": 2.0,
+            "m_0_oh_3": 3.0,
+            "m_0_oh_4": 4.0
+        },
+        "rhs_bin": 3.0
+    },
+    {
+        "name": "propellant_limit_1",
+        "relation": "<=",
+        "weight": 264.0,
+        "slack_variables": [
+            "propellant_limit_1_slack_0",
+            "propellant_limit_1_slack_1",
+            "propellant_limit_1_slack_2"
+        ],
+        "lhs": {
+            "m_1_oh_0": 0.0,
+            "m_1_oh_1": 2.0,
+            "m_1_oh_2": 2.0,
+            "m_1_oh_3": 3.0,
+            "m_1_oh_4": 4.0
+        },
+        "rhs": 4.0,
+        "lhs_bin": {
+            "m_1_oh_0": 0.0,
+            "m_1_oh_1": 2.0,
+            "m_1_oh_2": 2.0,
+            "m_1_oh_3": 3.0,
+            "m_1_oh_4": 4.0
+        },
+        "rhs_bin": 4.0
+    },
+    {
+        "name": "propellant_limit_2",
+        "relation": "<=",
+        "weight": 264.0,
+        "slack_variables": [
+            "propellant_limit_2_slack_0",
+            "propellant_limit_2_slack_1"
+        ],
+        "lhs": {
+            "m_2_oh_0": 0.0,
+            "m_2_oh_1": 2.0,
+            "m_2_oh_2": 2.0,
+            "m_2_oh_3": 3.0,
+            "m_2_oh_4": 4.0
+        },
+        "rhs": 2.0,
+        "lhs_bin": {
+            "m_2_oh_0": 0.0,
+            "m_2_oh_1": 2.0,
+            "m_2_oh_2": 2.0,
+            "m_2_oh_3": 3.0,
+            "m_2_oh_4": 4.0
+        },
+        "rhs_bin": 2.0
+    },
+    {
+        "name": "maneuver_capability_2",
+        "relation": "==",
+        "weight": 264.0,
+        "slack_variables": [],
+        "lhs": {
+            "m_2_oh_0": 1.0
+        },
+        "rhs": 1.0,
+        "lhs_bin": {
+            "m_2_oh_0": 1.0
+        },
+        "rhs_bin": 1.0
+    },
+    {
+        "name": "satellite_debris_avoidance_0_1",
+        "relation": "==",
+        "weight": 264.0,
+        "slack_variables": [],
+        "lhs": {
+            "m_0_oh_1": 1.0
+        },
+        "rhs": 0.0,
+        "lhs_bin": {
+            "m_0_oh_1": 1.0
+        },
+        "rhs_bin": 0.0
+    },
+    {
+        "name": "satellite_debris_avoidance_1_2",
+        "relation": "==",
+        "weight": 264.0,
+        "slack_variables": [],
+        "lhs": {
+            "m_1_oh_2": 1.0
+        },
+        "rhs": 0.0,
+        "lhs_bin": {
+            "m_1_oh_2": 1.0
+        },
+        "rhs_bin": 0.0
+    },
+    {
+        "name": "satellite_satellite_avoidance_0_1_hold",
+        "relation": "<=",
+        "weight": 264.0,
+        "slack_variables": [
+            "satellite_satellite_avoidance_0_1_hold_slack_0"
+        ],
+        "lhs": {
+            "m_0_oh_0": 1.0,
+            "m_1_oh_0": 1.0
+        },
+        "rhs": 1.0,
+        "lhs_bin": {
+            "m_0_oh_0": 1.0,
+            "m_1_oh_0": 1.0
+        },
+        "rhs_bin": 1.0
+    },
+    {
+        "name": "m_0_one_hot_sum",
+        "relation": "==",
+        "weight": 264.0,
+        "slack_variables": [],
+        "lhs": {
+            "m_0_oh_0": 1.0,
+            "m_0_oh_1": 1.0,
+            "m_0_oh_2": 1.0,
+            "m_0_oh_3": 1.0,
+            "m_0_oh_4": 1.0
+        },
+        "rhs": 1.0,
+        "lhs_bin": {
+            "m_0_oh_0": 1.0,
+            "m_0_oh_1": 1.0,
+            "m_0_oh_2": 1.0,
+            "m_0_oh_3": 1.0,
+            "m_0_oh_4": 1.0
+        },
+        "rhs_bin": 1.0
+    },
+    {
+        "name": "m_1_one_hot_sum",
+        "relation": "==",
+        "weight": 264.0,
+        "slack_variables": [],
+        "lhs": {
+            "m_1_oh_0": 1.0,
+            "m_1_oh_1": 1.0,
+            "m_1_oh_2": 1.0,
+            "m_1_oh_3": 1.0,
+            "m_1_oh_4": 1.0
+        },
+        "rhs": 1.0,
+        "lhs_bin": {
+            "m_1_oh_0": 1.0,
+            "m_1_oh_1": 1.0,
+            "m_1_oh_2": 1.0,
+            "m_1_oh_3": 1.0,
+            "m_1_oh_4": 1.0
+        },
+        "rhs_bin": 1.0
+    },
+    {
+        "name": "m_2_one_hot_sum",
+        "relation": "==",
+        "weight": 264.0,
+        "slack_variables": [],
+        "lhs": {
+            "m_2_oh_0": 1.0,
+            "m_2_oh_1": 1.0,
+            "m_2_oh_2": 1.0,
+            "m_2_oh_3": 1.0,
+            "m_2_oh_4": 1.0
+        },
+        "rhs": 1.0,
+        "lhs_bin": {
+            "m_2_oh_0": 1.0,
+            "m_2_oh_1": 1.0,
+            "m_2_oh_2": 1.0,
+            "m_2_oh_3": 1.0,
+            "m_2_oh_4": 1.0
+        },
+        "rhs_bin": 1.0
+    }
+]

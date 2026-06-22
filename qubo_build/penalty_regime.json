@@ -1,0 +1,31 @@
+{
+    "regime": "quadratic_slack",
+    "offset": 8976.0,
+    "objective_scale": 176.0,
+    "num_binary_variables": 23,
+    "binary_variables": [
+        "m_0_oh_0",
+        "m_0_oh_1",
+        "m_0_oh_2",
+        "m_0_oh_3",
+        "m_0_oh_4",
+        "m_1_oh_0",
+        "m_1_oh_1",
+        "m_1_oh_2",
+        "m_1_oh_3",
+        "m_1_oh_4",
+        "m_2_oh_0",
+        "m_2_oh_1",
+        "m_2_oh_2",
+        "m_2_oh_3",
+        "m_2_oh_4",
+        "propellant_limit_0_slack_0",
+        "propellant_limit_0_slack_1",
+        "propellant_limit_1_slack_0",
+        "propellant_limit_1_slack_1",
+        "propellant_limit_1_slack_2",
+        "propellant_limit_2_slack_0",
+        "propellant_limit_2_slack_1",
+        "satellite_satellite_avoidance_0_1_hold_slack_0"
+    ]
+}

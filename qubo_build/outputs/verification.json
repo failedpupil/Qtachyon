@@ -1,0 +1,14 @@
+{
+  "pegasus": {
+    "success": true,
+    "max_chain_length": 2,
+    "avg_chain_length": 1.3043478260869565,
+    "qubits_used": 30
+  },
+  "zephyr": {
+    "success": true,
+    "max_chain_length": 2,
+    "avg_chain_length": 1.3043478260869565,
+    "qubits_used": 30
+  }
+}
